@@ -469,8 +469,42 @@ export const Projects: ProjectInterface[] = [
     descriptionDetails: {
       paragraphs: [""],
       bullets: ["Developed using NextJS"],
-    },
-},
+    },  
+  },
+  {
+    id: "d1-shop",
+    companyName: "D1 Shop",
+    type: "Personal",
+    category: ["Web Dev", "UI/UX", "Frontend"],
+    shortDescription:
+      "Developed an landing page for men's skin care e-commerce",
+    websiteLink: "https://d1-shop-by-art.netlify.app/",
+    githubLink: "https://github.com/rhtra/d1-shop",
+    techStack: ["React"],
+    startDate: new Date("2025-09-25"),
+    endDate: new Date("2023-09-30"),
+    companyLogoImg: "/personal/d1-shop/logo.png",
+    // pagesInfoArr: [
+    //   {
+    //     title: "",
+    //     description: "",
+    //     imgArr: ["/projects/"],
+    //   },
+    //   {
+    //     title: "",
+    //     description:
+    //       "",
+    //     imgArr: [
+    //       "",
+    //       "",
+    //     ],
+    //   },
+    // ],
+    descriptionDetails: {
+      paragraphs: [""],
+      bullets: ["Developed using React, Typescript and SCSS"],
+    },  
+  },
 
 ];
 
