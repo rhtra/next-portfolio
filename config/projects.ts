@@ -29,6 +29,36 @@ export interface ProjectInterface {
 
 export const Projects: ProjectInterface[] = [
   {
+    id: "egis",
+    companyName: "Egis Philippines",
+    type: "Professional",
+    category: ["Web Dev", "Full Stack", "Frontend"],
+    shortDescription:
+      "Developed modules for a system that caters to customers regarding cyber security for different establishments like malls, hotels and public places",
+    websiteLink: "https://www.egis-group.com/locations/asia/philippines",
+    techStack: [
+      "React",
+      ".NET",
+      "AWS",
+    ],
+    startDate: new Date("2025-11-01"),
+    endDate: new Date("2026-06-30"),
+    companyLogoImg: "/projects/egis/logo.png",
+    descriptionDetails: {
+      paragraphs: [
+        "I was hired in Egis as a Senior Frontend Developer.",
+        "During my time at Egis, I had the opportunity to work on a dynamic and user-focused modules that includes vehicle registration, terms and conditions popup, billing, crediting, etc.",
+        "Egis Philippines focuses on engineering including toll systems, road construction, flood control, etc."
+      ],
+      bullets: [
+        "Developed and enhanced React/TypeScript features for Easytrip platforms supporting NLEX, CAVITEX and CALAX, including file library, account closure and toll billing workflows.",
+        "Built reusable frontend components and integrated AWS S3 for file uploads; implemented forms with React Hook Form and interfaces with Material UI and Tailwind CSS.",
+        "Conducted frontend code reviews and collaborated with business analysts, backend developers and QA testers to deliver sprint requirements.",
+        "Coordinated deployments across development, staging and production environments and demonstrated completed features to clients during sprint reviews.",
+      ],
+    },
+  },
+  {
     id: "decypher-tech",
     companyName: "Decypher Tech",
     type: "Professional",
@@ -299,6 +329,24 @@ export const Projects: ProjectInterface[] = [
         "Used SVN for code repository",
         "Experienced Agile for methodology",
       ],
+    },
+  },
+  {
+    id: "marj-arsolon",
+    companyName: "Pickleball Reservation",
+    type: "Personal",
+    category: ["Web Dev", "UI/UX", "Frontend"],
+    shortDescription:
+      "Developed a user-friendly system for pickleball court reservations",
+    websiteLink: "https://rally-reservation-by-art.netlify.app/",
+    githubLink: "https://github.com/rhtra/reservation-system",
+    techStack: ["React", "CSS 3"],
+    startDate: new Date("2026-11-30"),
+    endDate: new Date("2026-12-30"),
+    companyLogoImg: "/personal/pickleball/logo.png",
+    descriptionDetails: {
+      paragraphs: ["Pickleball reservation/booking"],
+      bullets: ["Developed using React Microfrontend"],
     },
   },
   {
