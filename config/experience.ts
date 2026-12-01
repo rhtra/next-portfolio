@@ -17,6 +17,28 @@ export interface ExperienceInterface {
 
 export const experiences: ExperienceInterface[] = [
   {
+    id: "egis",
+    position: "Senior Web Developer",
+    company: "Egis",
+    location: "Philippines",
+    startDate: new Date("2025-11-01"),
+    endDate: new Date("2026-06-30"),
+    description: [
+      "Led development of various modules on the system",
+      "Deployment to development, staging and production servers",
+      "Code Reviews, merging of PRs",
+    ],
+    achievements: [
+      "Developed and enhanced React/TypeScript features for Easytrip platforms supporting NLEX, CAVITEX and CALAX, including file library, account closure and toll billing workflows.",
+      "Built reusable frontend components and integrated AWS S3 for file uploads; implemented forms with React Hook Form and interfaces with Material UI and Tailwind CSS.",
+      "Conducted frontend code reviews and collaborated with business analysts, backend developers and QA testers to deliver sprint requirements.",
+      "Coordinated deployments across development, staging and production environments and demonstrated completed features to clients during sprint reviews.",
+    ],
+    skills: ["Typescript", "React", ".NET", "MySQL", "AWS", "Git"],
+    companyUrl: "https://www.egis-group.com/locations/asia/philippines",
+    logo: "/projects/egis/logo.png",
+  },
+  {
     id: "decypher",
     position: "Senior Web Developer (Temporary Contract)",
     company: "Decypher Tech",
