@@ -333,7 +333,7 @@ export const Projects: ProjectInterface[] = [
   },
   {
     id: "rally-pickleball",
-    companyName: "Pickleball Reservation",
+    companyName: "Pet Grooming Reservation",
     type: "Personal",
     category: ["Web Dev", "UI/UX", "Frontend"],
     shortDescription:
