@@ -332,7 +332,25 @@ export const Projects: ProjectInterface[] = [
     },
   },
   {
-    id: "rally-pickleball",
+    id: "shop-sphere",
+    companyName: "Shop Sphere",
+    type: "Personal",
+    category: ["Web Dev", "UI/UX", "Frontend"],
+    shortDescription:
+      "E-commerce mobile application for different categories like appliances, clothes, gadgets, etc.",
+    websiteLink: "https://shopsphere-by-art.arthur-a-buenaventura.workers.dev/",
+    githubLink: "https://github.com/rhtra/shopsphere",
+    techStack: ["Flutter", "AI"],
+    startDate: new Date("2026-12-18"),
+    endDate: new Date("2026-12-18"),
+    companyLogoImg: "/personal/shop-sphere/logo.png",
+    descriptionDetails: {
+      paragraphs: ["Shop Sphere for your shopping needs"],
+      bullets: ["Developed using Flutter"],
+    },
+  },
+  {
+    id: "pet-reservation",
     companyName: "Pet Grooming Reservation",
     type: "Personal",
     category: ["Web Dev", "UI/UX", "Frontend"],
@@ -345,8 +363,8 @@ export const Projects: ProjectInterface[] = [
     endDate: new Date("2026-12-18"),
     companyLogoImg: "/personal/pet-reservation/logo.png",
     descriptionDetails: {
-      paragraphs: ["Pickleball reservation/booking"],
-      bullets: ["Developed using React Microfrontend"],
+      paragraphs: ["Pet Grooming reservation/booking"],
+      bullets: ["Developed using React Typescript, Tailwind"],
     },
   },
   {

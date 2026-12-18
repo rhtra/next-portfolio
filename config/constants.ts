@@ -66,7 +66,8 @@ export type ValidSkills =
   | "Salesforce"
   | "MsSQL"
   | "Wordpress"
-  | "CodeIgniter";
+  | "CodeIgniter"
+  | "AI";
 
 export type ValidCategory =
   | "Full Stack"
