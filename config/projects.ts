@@ -332,7 +332,25 @@ export const Projects: ProjectInterface[] = [
     },
   },
   {
-    id: "marj-arsolon",
+    id: "rally-pickleball",
+    companyName: "Pickleball Reservation",
+    type: "Personal",
+    category: ["Web Dev", "UI/UX", "Frontend"],
+    shortDescription:
+      "Developed a user-friendly system for pet day care reservations",
+    websiteLink: "https://pet-reservation-by-art.netlify.app/",
+    githubLink: "https://github.com/rhtra/pet-reservation",
+    techStack: ["React", "CSS 3"],
+    startDate: new Date("2026-12-18"),
+    endDate: new Date("2026-12-18"),
+    companyLogoImg: "/personal/pet-reservation/logo.png",
+    descriptionDetails: {
+      paragraphs: ["Pickleball reservation/booking"],
+      bullets: ["Developed using React Microfrontend"],
+    },
+  },
+  {
+    id: "rally-pickleball",
     companyName: "Pickleball Reservation",
     type: "Personal",
     category: ["Web Dev", "UI/UX", "Frontend"],
@@ -342,7 +360,7 @@ export const Projects: ProjectInterface[] = [
     githubLink: "https://github.com/rhtra/reservation-system",
     techStack: ["React", "CSS 3"],
     startDate: new Date("2026-11-30"),
-    endDate: new Date("2026-12-30"),
+    endDate: new Date("2026-11-30"),
     companyLogoImg: "/personal/pickleball/logo.png",
     descriptionDetails: {
       paragraphs: ["Pickleball reservation/booking"],
@@ -396,22 +414,6 @@ export const Projects: ProjectInterface[] = [
     startDate: new Date("2024-08-19"),
     endDate: new Date("2024-08-19"),
     companyLogoImg: "/personal/snapsite/logo.png",
-    // pagesInfoArr: [
-    //   {
-    //     title: "",
-    //     description: "",
-    //     imgArr: ["/projects/"],
-    //   },
-    //   {
-    //     title: "",
-    //     description:
-    //       "",
-    //     imgArr: [
-    //       "",
-    //       "",
-    //     ],
-    //   },
-    // ],
     descriptionDetails: {
       paragraphs: ["Landing page for a dating site with registration page with steps"],
       bullets: ["Developed using React"],
