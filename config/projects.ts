@@ -332,6 +332,24 @@ export const Projects: ProjectInterface[] = [
     },
   },
   {
+    id: "fit-fuel",
+    companyName: "Shop Sphere",
+    type: "Personal",
+    category: ["Web Dev", "UI/UX", "Frontend"],
+    shortDescription:
+      "Mobile app for gym membership, tdee calculator and other fitness items",
+    websiteLink: "https://https://fitfuel-by-art.netlify.app/",
+    githubLink: "https://github.com/rhtra/fitfuel",
+    techStack: ["React Native", "AI"],
+    startDate: new Date("2026-12-20"),
+    endDate: new Date("2026-12-20"),
+    companyLogoImg: "/personal/fitfuel/logo.png",
+    descriptionDetails: {
+      paragraphs: ["Fit Fuel for everything about fitness"],
+      bullets: ["Developed using React Native"],
+    },
+  },
+  {
     id: "shop-sphere",
     companyName: "Shop Sphere",
     type: "Personal",
